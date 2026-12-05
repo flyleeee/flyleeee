@@ -45,7 +45,7 @@ Other      🕓 3m  ██████░░░░░░░░░░░░░░
 ```text
 🔫 Counter-Strike 2                 🕘 1788 hrs 46 mins
 🐹 Warframe                         🕘 1143 hrs 23 mins
-🎮 Apex Legends                     🕘 939 hrs 28 mins
+🎮 Apex Legends                     🕘 939 hrs 43 mins
 💻 Wallpaper Engine                 🕘 149 hrs 27 mins
 🎮 Lethal Company                   🕘 59 hrs 0 mins
 ```
